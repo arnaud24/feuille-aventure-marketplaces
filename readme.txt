@@ -1,0 +1,1 @@
+Feuille Aventure – Marketplaces (Affiliation) 0.7.0
